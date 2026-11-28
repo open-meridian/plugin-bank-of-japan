@@ -36,10 +36,9 @@ On the deployment's **Data sources** page (deployment admins), for each of
 ## The records
 
 Each rate is about a record named by the Bank's name for it at `boj`:
-`boj:Call Rate, Uncollateralized Overnight` (TONA),
-`boj:Call Rate, Collateralized Overnight`, `boj:Call Rate, Uncollateralized`
-(the term rates' curve) and `boj:The Basic Discount Rate and Basic Loan Rate`.
-The platform does not seed them yet, and the plugin never makes one: the
-Datasets page's Records tab shows each as not held, and its values wait
-until your deployment holds it. The US dollar and the euro are found by
-their ISO 4217 codes.
+`boj:Call Rate, Uncollateralized Overnight` (TONA), `boj:Call Rate,
+Collateralized Overnight`, `boj:Call Rate, Uncollateralized` (the term rates'
+curve) and `boj:The Basic Discount Rate and Basic Loan Rate`. The plugin never
+makes one: while your deployment does not hold one, the Datasets page's
+Records tab shows it as not held, and its values wait until your deployment
+holds it. The US dollar and the euro are found by their ISO 4217 codes.
