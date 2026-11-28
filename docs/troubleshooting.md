@@ -11,7 +11,7 @@
 
 | What you see | What it means | What to do |
 |---|---|---|
-| **N records not held** | Your deployment holds no record for a rate: the platform does not seed them yet | Nothing the plugin can do: it never makes a record. Their values are served once your deployment holds them |
+| **N records not held** | Your deployment holds no record for a rate | Nothing the plugin can do: it never makes a record. Their values are served once your deployment holds them |
 | A currency not resolved | Its ISO 4217 code found no cash instrument, or two | Complete or merge the instrument at the Instruments page |
 
 ## Days and subjects

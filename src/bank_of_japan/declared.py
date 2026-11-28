@@ -72,7 +72,7 @@ BOJ_TERMS = (
     + CREDIT
     + " Excessive access is prohibited; "
     "the Bank may limit access under load, and suspend or change the API without notice. "
-    "Its licence default is served, not kept (ruling 132): the plugin pulls these data only "
+    "Its licence default is served, not kept: the plugin pulls these data only "
     "when wanted and keeps none of them; whether the lake keeps its rows is the deployment "
     "admin's licence to set, once the admin has recorded the Bank's permission. The plugin "
     "notifies the Bank of nothing: that is the deployment's to do."
