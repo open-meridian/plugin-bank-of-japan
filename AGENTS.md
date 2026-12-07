@@ -1,7 +1,7 @@
 # meridian-bank-of-japan
 
 The Bank of Japan's TONA, money-market rates and exchange rates as an Open
-Meridian data plugin, in Python on the open-meridian SDK (0.36.0, contract
+Meridian data plugin, in Python on the open-meridian SDK (0.38.0, contract
 30). Its one role is `data`. It is the Bank of Japan's data plugin in Tier 1
 of the approved build order (the product owner, items 128, 132, 140 and 175,
 2026-11-19).
